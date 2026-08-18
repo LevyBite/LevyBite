@@ -13,6 +13,7 @@ I am a High School Student tracking the Science and Technology path, currently e
 ### Tech Stack & Tools
 
 * **Languages:** Python (focused on logic, scripts, and math applications, including development on TI-Nspire CX platforms) and HTML5.
+
 * **Workflow:** Git, GitHub, and AI-assisted development.
 
 ### Current Projects
